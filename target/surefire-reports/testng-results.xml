@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-19T21:44:53 IST" name="Surefire suite" finished-at="2025-09-19T21:47:01 IST" duration-ms="128047">
+    <groups>
+    </groups>
+    <test started-at="2025-09-19T21:44:53 IST" name="Surefire test" finished-at="2025-09-19T21:47:01 IST" duration-ms="128047">
+      <class name="com.example.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.LoginPageTest@56de5251]" started-at="2025-09-19T21:44:53 IST" name="setUp" finished-at="2025-09-19T21:46:51 IST" duration-ms="118339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulLogin()[pri:0, instance:com.example.LoginPageTest@56de5251]" started-at="2025-09-19T21:46:51 IST" name="testSuccessfulLogin" finished-at="2025-09-19T21:47:00 IST" duration-ms="9469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.LoginPageTest@56de5251]" started-at="2025-09-19T21:47:00 IST" name="tearDown" finished-at="2025-09-19T21:47:01 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.LoginPageTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
